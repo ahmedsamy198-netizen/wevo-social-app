@@ -2,24 +2,33 @@
   "expo": {
     "name": "Wevo",
     "slug": "wevo-social-app",
+    "owner": "ahmedsamy198",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "image": "./splash-icon.png",
+      "image": "./splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
     },
     "android": {
       "package": "com.ahmed.wevo",
       "adaptiveIcon": {
-        "foregroundImage": "./android-icon-foreground.png",
-        "backgroundImage": "./android-icon-background.png"
+        "foregroundImage": "./adaptive-icon.png",
+        "backgroundColor": "#ffffff"
       }
     },
     "web": {
       "favicon": "./favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4f005a94-2001-4187-9515-4a2af007197c"
+      }
     }
   }
 }
