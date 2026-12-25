@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "WEVO Social App",
+    "name": "Wevo",
     "slug": "wevo-social-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,10 +12,10 @@
       "backgroundColor": "#ffffff"
     },
     "android": {
-      "package": "com.ahmedsamy.wevosocialapp",
+      "package": "com.ahmed.wevo",
       "adaptiveIcon": {
         "foregroundImage": "./android-icon-foreground.png",
-        "backgroundColor": "#ffffff"
+        "backgroundImage": "./android-icon-background.png"
       }
     },
     "web": {
